@@ -14,8 +14,17 @@
 | 檔案 | 用途 |
 | --- | --- |
 | `HW4_Submission_final.zip` | 原本的繳交壓縮檔，內含六個階段的成果。 |
-| `HW4_raw_dataset.zip` | 原始 ENVI 資料、Header 及課程 Readme。將 ZIP 內容解壓至儲存庫下的 `紅外線作業資料/`。 |
-| `registered_all.npy` | 完整配準的浮點影像。下載後放到 `HW4_Submission/01_三角形影像對位/`，搭配該目錄的 `tracking.csv` 使用。也可透過原始資料重新產生。 |
+| `HW4_raw_dataset.zip.xz` | 以 XZ 無損壓縮的原始課程 ZIP，內含 ENVI 資料、Header 及課程 Readme。展開 XZ 後，將 ZIP 內容解壓至儲存庫下的 `紅外線作業資料/`。 |
+| `registered_all.npy.xz` | 完整配準的浮點影像。展開 XZ 後將 `registered_all.npy` 放到 `HW4_Submission/01_三角形影像對位/`，搭配該目錄的 `tracking.csv` 使用。也可透過原始資料重新產生。 |
 | `SHA256SUMS.txt` | 檔案校驗清單。在三個下載檔所在目錄執行 `shasum -a 256 -c SHA256SUMS.txt`。 |
+
+下載附件到儲存庫根目錄後，可使用 `xz` 與 `unzip` 解壓。
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt
+xz -dk HW4_raw_dataset.zip.xz registered_all.npy.xz
+unzip -n HW4_raw_dataset.zip -d '紅外線作業資料'
+mv -n registered_all.npy 'HW4_Submission/01_三角形影像對位/'
+```
 
 原始資料解壓後，確認 `紅外線作業資料/20241211_1/temp4envi` 與 `temp4envi.hdr` 同層。課程簡報 `Week10_IR.pdf` 隨儲存庫存放在原始資料目錄。從 `HW4_Submission/` 依照重現指令建立環境及執行程式。
