@@ -1,0 +1,12 @@
+Wrist ROI (x,y): (309, 208); size 7×7.
+Exploratory wrist-only fit. Actual cuff release index unknown.
+Trial start: sustained positive wrist rate.
+100 consecutive frames: 1962–2061 (zero-based, inclusive).
+Blackbody correction anchor (median of 0–59): 29.35989.
+Usable pixels: 49/49; all frames passed registration QC.
+Degree 4; ln(pixel value) vs ln(relative frame 1–100); log-space RMSE 0.002288291.
+Corrected ROI mean first/last: 37.173982 / 37.811754.
+Contrast: inner 3×3 vs remaining ring of the same ROI. Triplet order is original, first, second.
+Frame 1986 (sample 25): signed differences [0.0878991, 0.0032844, 0.0027753], CNR [0.93995, 1.32586, 1.41274].
+Frame 2011 (sample 50): signed differences [0.2092748, 0.0039187, -0.0014398], CNR [1.85637, 1.67422, 0.32535].
+Frame 2036 (sample 75): signed differences [0.2123615, 0.0025905, -0.0052811], CNR [1.61781, 0.94061, 0.57067].

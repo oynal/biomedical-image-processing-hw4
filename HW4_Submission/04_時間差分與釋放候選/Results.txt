@@ -1,0 +1,47 @@
+Data: 2735 physical layers; header 0–2699; finite paired ROI data 2539.
+Blue/near/marked/wrist centers (x,y): ((205, 39), (193, 35), (272, 158), (309, 208)). All windows are 7×7.
+Blackbody native NCC: 0.84587–1.00000.
+Marked skin is below blue in 2539 of 2539 paired primary frames.
+Frame units only. Rates from raw contiguous runs and 31-frame order-2 fit.
+Temperature changes: pixel value. No cuff release frame or TSR window assigned.
+Lag 10: finite, QC-passing endpoints 2477, with no QC gap 2427 (header frames).
+Lag 20: finite, QC-passing endpoints 2462, with no QC gap 2347 (header frames).
+Lag 50: finite, QC-passing endpoints 2431, with no QC gap 2159 (header frames).
+Lag 100: finite, QC-passing endpoints 2391, with no QC gap 1938 (header frames).
+Frames 0–99: blue_raw=37.78904, near_raw=37.62084, yellow_raw=36.10408, wrist_raw=38.15457, blackbody_raw=29.45690, blue_minus_blackbody=8.33477, blue_minus_near=0.17364, blue_minus_yellow=1.68192, wrist_minus_blackbody=8.69758
+Frames 1325–1345: blue_raw=40.93266, near_raw=40.74082, yellow_raw=39.48402, wrist_raw=41.80601, blackbody_raw=33.22768, blue_minus_blackbody=7.70939, blue_minus_near=0.18940, blue_minus_yellow=1.44114, wrist_minus_blackbody=8.59760
+Frames 1365–1384: blue_raw=40.95987, near_raw=40.74952, yellow_raw=39.56177, wrist_raw=41.90092, blackbody_raw=33.28072, blue_minus_blackbody=7.68210, blue_minus_near=0.22140, blue_minus_yellow=1.41051, wrist_minus_blackbody=8.61637
+Frames 1860–1890: blue_raw=41.73664, near_raw=41.44359, yellow_raw=40.32520, wrist_raw=42.16411, blackbody_raw=34.31458, blue_minus_blackbody=7.43420, blue_minus_near=0.29413, blue_minus_yellow=1.42289, wrist_minus_blackbody=7.84914
+Frames 1900–1940: blue_raw=41.80108, near_raw=41.51255, yellow_raw=40.45055, wrist_raw=42.21828, blackbody_raw=34.37803, blue_minus_blackbody=7.42643, blue_minus_near=0.29238, blue_minus_yellow=1.35068, wrist_minus_blackbody=7.84112
+Frames 1965–1984: blue_raw=41.98843, near_raw=41.69641, yellow_raw=40.61620, wrist_raw=42.38367, blackbody_raw=34.54511, blue_minus_blackbody=7.43949, blue_minus_near=0.28842, blue_minus_yellow=1.36824, wrist_minus_blackbody=7.83243
+Frames 2010–2039: blue_raw=41.98460, near_raw=41.72013, yellow_raw=40.61269, wrist_raw=42.75266, blackbody_raw=34.58048, blue_minus_blackbody=7.39587, blue_minus_near=0.25571, blue_minus_yellow=1.36621, wrist_minus_blackbody=8.20364
+Frames 2045–2065: blue_raw=41.98038, near_raw=41.72510, yellow_raw=40.61796, wrist_raw=43.04306, blackbody_raw=34.61560, blue_minus_blackbody=7.38318, blue_minus_near=0.25374, blue_minus_yellow=1.36117, wrist_minus_blackbody=8.44301
+Frames 2075–2115: blue_raw=42.02436, near_raw=41.76799, yellow_raw=40.65946, wrist_raw=43.19249, blackbody_raw=34.66572, blue_minus_blackbody=7.35865, blue_minus_near=0.25267, blue_minus_yellow=1.35892, wrist_minus_blackbody=8.53222
+Frames 2400–2499: blue_raw=42.44384, near_raw=42.24483, yellow_raw=41.01493, wrist_raw=43.52671, blackbody_raw=35.16981, blue_minus_blackbody=7.27468, blue_minus_near=0.19763, blue_minus_yellow=1.42562, wrist_minus_blackbody=8.35851
+Frames 2470–2499: blue_raw=42.46559, near_raw=42.25378, yellow_raw=41.02314, wrist_raw=43.56358, blackbody_raw=35.19358, blue_minus_blackbody=7.27216, blue_minus_near=0.19483, blue_minus_yellow=1.42915, wrist_minus_blackbody=8.39425
+Frames 2514–2539: blue_raw=42.62894, near_raw=42.38811, yellow_raw=41.21267, wrist_raw=43.60489, blackbody_raw=35.38613, blue_minus_blackbody=7.22359, blue_minus_near=0.24064, blue_minus_yellow=1.41156, wrist_minus_blackbody=8.20776
+Frames 2540–2569: blue_raw=42.68303, near_raw=42.43263, yellow_raw=41.27893, wrist_raw=43.76570, blackbody_raw=35.40819, blue_minus_blackbody=7.27548, blue_minus_near=0.25091, blue_minus_yellow=1.42342, wrist_minus_blackbody=8.36070
+Early edge contrast, lag 10, 1352→1362: corrected blue +0.02619, wrist +0.03141, upper/distal medians [0.00792, 0.01515], gap_free=True.
+Early edge contrast, lag 20, 1342→1362: corrected blue -0.00667, wrist +0.04500, upper/distal medians [-0.00278, 0.01991], gap_free=True.
+Early edge contrast, lag 50, 1312→1362: corrected blue -0.03457, wrist +0.04137, upper/distal medians [-0.0041, 0.03651], gap_free=True.
+Early edge contrast, lag 100, 1262→1362: corrected blue -0.02338, wrist +0.05006, upper/distal medians [-0.01647, 0.07792], gap_free=True.
+Transient distal changes, lag 10, 1914→1924: corrected blue +0.01967, wrist -0.00262, upper/distal medians [0.02215, 0.0055], gap_free=True.
+Transient distal changes, lag 20, 1904→1924: corrected blue +0.00622, wrist +0.04386, upper/distal medians [0.04218, 0.0397], gap_free=True.
+Transient distal changes, lag 50, 1874→1924: corrected blue +0.02823, wrist -0.00909, upper/distal medians [0.03281, 0.01157], gap_free=True.
+Transient distal changes, lag 100, 1824→1924: corrected blue +0.00627, wrist -0.01041, upper/distal medians [0.01127, -0.00151], gap_free=True.
+Distal rebound, lag 10, 2051→2061: corrected blue -0.01060, wrist +0.04505, upper/distal medians [-0.00197, -0.01431], gap_free=True.
+Distal rebound, lag 20, 2041→2061: corrected blue -0.02072, wrist +0.07631, upper/distal medians [-0.01815, -0.01641], gap_free=True.
+Distal rebound, lag 50, 2011→2061: corrected blue +0.01076, wrist +0.41888, upper/distal medians [0.02367, 0.07192], gap_free=True.
+Distal rebound, lag 100, 1961→2061: corrected blue -0.06033, wrist +0.63727, upper/distal medians [-0.07725, 0.00331], gap_free=True.
+Later in the same rebound, lag 10, 2100→2110: corrected blue +0.02862, wrist +0.00643, upper/distal medians [0.00808, 0.0017], gap_free=True.
+Later in the same rebound, lag 20, 2090→2110: corrected blue +0.04076, wrist +0.02421, upper/distal medians [0.00594, 0.03335], gap_free=True.
+Later in the same rebound, lag 50, 2060→2110: corrected blue +0.00360, wrist +0.08794, upper/distal medians [-0.02155, 0.02718], gap_free=True.
+Later in the same rebound, lag 100, 2010→2110: corrected blue -0.00688, wrist +0.54206, upper/distal medians [-0.01009, 0.09166], gap_free=True.
+Late motion, lag 10, 2525→2535: corrected blue +0.04011, wrist +0.06801, upper/distal medians [0.02764, 0.02881], gap_free=True.
+Late motion, lag 20, 2515→2535: corrected blue +0.02477, wrist +0.11649, upper/distal medians [0.00687, 0.09501], gap_free=True.
+Late motion, lag 50, 2485→2535: corrected blue -0.02722, wrist -0.13673, upper/distal medians [-0.05691, -0.12646], gap_free=False.
+Late motion, lag 100, 2435→2535: corrected blue -0.02027, wrist -0.00595, upper/distal medians [-0.05912, -0.08049], gap_free=False.
+Early edge contrast: 71/71 possible event frames have 100 subsequent QC-pass frames.
+Transient distal changes: 101/101 possible event frames have 100 subsequent QC-pass frames.
+Distal rebound: 91/91 possible event frames have 100 subsequent QC-pass frames.
+Late motion: 0/81 possible event frames have 100 subsequent QC-pass frames.

@@ -1,0 +1,31 @@
+Source: /Users/yangxiangyu/Desktop/研究所/碩一/碩一上/生醫影像處理系統/作業四/HW4_Submission/02_藍框熱區/blue_roi_blackbody_corrected.csv
+Header frames: 0–2699. Complete paired ROI frames: 2539.
+Blackbody-relative offsets available: 2735/2735 physical layers. Tail valid pairs outside the header: 17/35.
+Blue: (205,39); yellow: (193,35). Both 7×7.
+Acquisition rate and pixel value unit unknown. No release timestamp supplied.
+Columns below: raw blue, raw yellow, blackbody, corrected blue, corrected yellow, blue minus yellow.
+0–99: 37.78904, 37.62084, 29.45690, 37.69466, 37.52088, 0.17364
+100–199: 38.10369, 37.94848, 29.78218, 37.68524, 37.53216, 0.15574
+1400–1499: 41.11614, 40.87292, 33.47517, 36.99648, 36.76746, 0.23049
+1700–1799: 41.53257, 41.22473, 34.03588, 36.86810, 36.54750, 0.31617
+1965–1984: 41.98843, 41.69641, 34.54511, 36.79938, 36.51024, 0.28842
+2010–2039: 41.98460, 41.72013, 34.58048, 36.75577, 36.50261, 0.25571
+2400–2499: 42.44384, 42.24483, 35.16981, 36.63457, 36.43656, 0.19763
+2470–2499: 42.46559, 42.25378, 35.19358, 36.63205, 36.43584, 0.19483
+2514–2539: 42.62894, 42.38811, 35.38613, 36.58348, 36.34072, 0.24064
+2540–2569: 42.68303, 42.43263, 35.40819, 36.63537, 36.38132, 0.25091
+
+Scan of adjacent windows: medians after minus before; require >=85% paired frames per side.
+30-frame windows: maximum corrected-blue rise +0.05189 at boundary 2540, corrected-yellow +0.04060, blue-minus-yellow change +0.01027.
+30-frame windows: largest blue rise with positive contrast change +0.05189 at boundary 2540 (blue-minus-yellow change +0.01027).
+60-frame windows: maximum corrected-blue rise +0.01572 at boundary 70, corrected-yellow +0.01988, blue-minus-yellow change -0.00270.
+60-frame windows: largest blue rise with positive contrast change +0.00776 at boundary 2398 (blue-minus-yellow change +0.00672).
+100-frame windows: maximum corrected-blue rise +0.00147 at boundary 2445, corrected-yellow -0.00214, blue-minus-yellow change +0.00738.
+100-frame windows: largest blue rise with positive contrast change +0.00147 at boundary 2445 (blue-minus-yellow change +0.00738).
+2540–2569 minus 2514–2539: corrected blue/yellow/contrast changes +0.05189, +0.04060, +0.01027.
+2540–2569 minus 2470–2499 (pre-motion reference): corrected blue/yellow/contrast changes +0.00332, -0.05453, +0.05608.
+1450–1740, Contrast rise: 291/291 paired frames, 291/291 possible event frames with 100 subsequent QC-pass frames.
+1975–2040, Prior wrist clue: 66/66 paired frames, 66/66 possible event frames with 100 subsequent QC-pass frames.
+2490–2569, Late motion / short rise: 69/80 paired frames, 0/80 possible event frames with 100 subsequent QC-pass frames.
+Last complete 100-frame window by QC alone: 2344–2443.
+Release unconfirmed. No TSR window selected.

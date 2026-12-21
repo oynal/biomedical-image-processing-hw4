@@ -1,0 +1,8 @@
+Selected blue ROI, right of upper triangle A. Reference frame 0.
+Blue center (x,y) (205, 39), x=202–208, y=36–42.
+Adjacent tissue (yellow) center (x,y) (193, 35); both ROIs 7×7 pixels.
+Blue center maxima: 127 in the forearm; 182 in the selected cluster.
+Mean image from 84 sampled QC-pass frames.
+Mean-image blue, yellow, difference: 40.58850, 40.37652, 0.21199.
+Complete blue and yellow measurements: 2539/2700 header frames.
+Pixel value unit and acquisition rate unknown. No TSR window selected.

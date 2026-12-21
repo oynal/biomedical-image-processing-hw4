@@ -1,0 +1,11 @@
+Release 1975 adopted by manual judgment; no synchronized release log.
+Smoothed wrist thermal onset 1962; rate from the 31-frame fit.
+Common 100-frame interval 1976–2075, same wrist and tissue ROIs, masks and polynomial degree.
+Valid profiles in both methods: 73881; uncorrected log-space RMSE: 0.00304323727.
+CNR column order: original IR, first uncorrected, first corrected, second uncorrected, second corrected.
+100-frame median CNR: [7.807617, 3.352621, 3.372911, 0.308291, 0.361743]
+100-frame mean CNR: [7.534949, 3.311767, 3.313395, 0.924619, 0.952652]
+Frames out of 100 where derivative CNR exceeds original IR: [1, 1, 0, 0] (first uncorrected, first corrected, second uncorrected, second corrected).
+Frame 2000 (t=25): [8.099104, 3.491776, 3.543767, 3.241084, 3.251917]
+Frame 2025 (t=50): [7.670419, 5.455323, 5.474714, 0.14643, 0.088572]
+Frame 2050 (t=75): [5.857142, 2.756782, 2.718415, 0.201626, 0.263751]

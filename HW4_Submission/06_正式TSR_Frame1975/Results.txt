@@ -1,0 +1,18 @@
+Formal full-frame thermal signal reconstruction.
+Source: registered_all.npy; original raw recording 20241211_1 (ENVI).
+Release frame: 1975 (supplied by user, zero-based).
+First 100 post-release frames: 1976–2075, inclusive. QC pass: 100/100.
+Shape of each derivative sequence (frame,y,x): (100, 240, 320); staged storage float32.
+Mask: 73881/76800 complete positive profiles; 2919 nonfinite or uncovered profiles; 0 finite but nonpositive profiles.
+Degree 4; natural logarithms. t=1..100 relative frames. Sampling rate unknown.
+Blackbody reference median, frames 0–59: 29.35989; window offset range 4.79288 to 5.34364 pixel-value units.
+Log-space RMSE, all valid pixel samples: 0.0026815036.
+Wrist center (309, 208) and existing tissue center (297, 208), 7×7 each; common valid counts [49, 49].
+Original CNR uses raw registered IR. Derivative CNR uses TSR from blackbody-offset-corrected float IR.
+Triplet order: original IR, first derivative, second derivative.
+Median CNR across 100 frames: [7.807617, 3.372911, 0.361743].
+Mean CNR across 100 frames: [7.534949, 3.313395, 0.952652].
+Frames with derivative CNR above original: first 1/100; second 0/100.
+Frame 2000 (t=25): signed differences [0.85172799, 0.00795113, 0.00379031], CNR [8.099104, 3.543767, 3.251917].
+Frame 2025 (t=50): signed differences [1.08925566, 0.00954402, 0.0004647], CNR [7.670419, 5.474714, 0.088572].
+Frame 2050 (t=75): signed differences [1.003569, 0.00916938, -0.00242938], CNR [5.857142, 2.718415, 0.263751].

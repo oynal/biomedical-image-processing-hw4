@@ -1,0 +1,11 @@
+.DS_Store
+__MACOSX/
+._*
+__pycache__/
+*.py[cod]
+.venv/
+/紅外線作業資料/20241211_1/temp4envi
+/HW4_Submission/01_三角形影像對位/registered_all.npy
+/HW4_Submission_final.zip
+/HW4_raw_dataset.zip
+/SHA256SUMS.txt
